@@ -1,6 +1,6 @@
 ## Hi, I'm Rohan 👋
 
-🌐 [rohan-mistry.com](http://rohan-mistry.com/) &nbsp;·&nbsp; 💼 [LinkedIn](https://www.linkedin.com/in/r-mistry/) &nbsp;·&nbsp; 📫 [rohan.mistry@uwaterloo.ca](mailto:rohan.mistry@uwaterloo.ca)
+🌐 [rohan-mistry.com](http://rohan-mistry.com/) &nbsp;·&nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linkedin/linkedin-original.svg" alt="LinkedIn logo" height="16" align="absmiddle"> [LinkedIn](https://www.linkedin.com/in/r-mistry/) &nbsp;·&nbsp; 📫 [rohan.mistry@uwaterloo.ca](mailto:rohan.mistry@uwaterloo.ca)
 
 ### About me
 
